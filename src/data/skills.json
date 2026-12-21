@@ -1,0 +1,106 @@
+{
+  "title": "Technical Skills",
+  "hint": "Tap any skill for details →",
+  "items": [
+    {
+      "name": "React",
+      "level": 85,
+      "icon": "/icons/react.svg",
+      "years": 1.5,
+      "description": "Short note about how you use React in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Next.js",
+      "level": 80,
+      "icon": "/icons/nextjs.svg",
+      "years": 1.5,
+      "description": "Short note about how you use Next.js in your projects. Replace this text with your own."
+    },
+    {
+      "name": "TypeScript",
+      "level": 80,
+      "icon": "/icons/typescript.svg",
+      "years": 1.5,
+      "description": "Short note about how you use TypeScript in your projects. Replace this text with your own."
+    },
+    {
+      "name": "JavaScript",
+      "level": 85,
+      "icon": "/icons/javascript.svg",
+      "years": 2,
+      "description": "Short note about how you use JavaScript in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Tailwind CSS",
+      "level": 85,
+      "icon": "/icons/tailwindcss.svg",
+      "years": 1.5,
+      "description": "Short note about how you use Tailwind CSS in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Node.js",
+      "level": 75,
+      "icon": "/icons/nodejs.svg",
+      "years": 1,
+      "description": "Short note about how you use Node.js in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Express",
+      "level": 75,
+      "icon": "/icons/express.svg",
+      "years": 1,
+      "description": "Short note about how you use Express in your projects. Replace this text with your own."
+    },
+    {
+      "name": "PostgreSQL",
+      "level": 70,
+      "icon": "/icons/postgresql.svg",
+      "years": 1,
+      "description": "Short note about how you use PostgreSQL in your projects. Replace this text with your own."
+    },
+
+    {
+      "name": "MySQL",
+      "level": 65,
+      "icon": "/icons/mysql.svg",
+      "years": 1,
+      "description": "Short note about how you use MySQL in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Python",
+      "level": 50,
+      "icon": "/icons/python.svg",
+      "years": 2,
+      "description": "Short note about how you use Python in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Git & GitHub",
+      "level": 85,
+      "icon": "/icons/git.svg",
+      "years": 1.5,
+      "description": "Short note about how you use Git & GitHub in your projects. Replace this text with your own."
+    },
+    {
+      "name": "BitBucket",
+      "level": 65,
+      "icon": "/icons/bitbucket.svg",
+      "years": 1,
+      "description": "Short note about how you use BitBucket in your projects. Replace this text with your own."
+    },
+    {
+      "name": "Docker",
+      "level": 50,
+      "icon": "/icons/docker.svg",
+      "years": 1,
+      "description": "Short note about how you use Docker in your projects. Replace this text with your own."
+    },
+
+    {
+      "name": "Figma",
+      "level": 70,
+      "icon": "/icons/figma.svg",
+      "years": 1.5,
+      "description": "Short note about how you use Figma in your projects. Replace this text with your own."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Numaan Kazi",
+  "initials": "NK",
+  "role": "<FullStackDeveloper />",
+  "tagline": "Building scalable web applications and seamless digital experiences with clean, maintainable code",
+  "image": "/images/my-image.jpeg",
+  "ctaLabel": "./download-resume",
+  "ctaLabel2": "./lets-connect",
+  "socials": [
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "handle": "@Numaan-Kazi",
+      "url": "https://github.com/Numaan-Kazi"
+    },
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Numaan Kazi",
+      "url": "https://www.linkedin.com/in/numaan-kazi-284894431/"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "handle": "Numaan Kazi",
+      "url": "https://instagram.com/nk.__014"
+    },
+    {
+      "platform": "email",
+      "label": "Email",
+      "handle": "numaan.kazi@example.com",
+      "url": "mailto:numaankazi145@gmail.com"
+    }
+  ],
+  "about": {
+    "title": "About Me",
+    "summary": "I'm a passionate full-stack developer with 1+ years of experience creating digital solutions that combine beautiful design with powerful functionality.",
+    "codeFile": "developer.js",
+    "developer": {
+      "name": "Numaan Kazi",
+      "location": "Pune, India",
+      "experience": "1+ years",
+      "passion": "Building amazing products",
+      "skills": {
+        "frontend": ["Next.js", "React", "Angular", "TypeScript"],
+        "backend": ["Node.js", "Express"],
+        "databases": ["PostgreSQL", "MySQL"]
+      },
+      "currentFocus": "Full-stack development",
+      "alwaysLearning": true
+    },
+    "highlights": [
+      {
+        "icon": "layers",
+        "title": "Full-Stack Development",
+        "description": "Building responsive, scalable web applications using React.js, Next.js, TypeScript, Node.js, and Express.js."
+      },
+      {
+        "icon": "zap",
+        "title": "API Development & Integration",
+        "description": "Developing RESTful APIs, implementing CRUD operations, and managing efficient frontend-backend communication."
+      },
+      {
+        "icon": "shield",
+        "title": "Authentication & Security",
+        "description": "Implementing Google OAuth, role-based access control, protected routes, and user-specific data isolation."
+      },
+      {
+        "icon": "database",
+        "title": "Database Management",
+        "description": "Designing relational data models, writing SQL queries, and managing persistent data using PostgreSQL and MySQL."
+      }
+    ]
+  }
+}

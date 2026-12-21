@@ -1,0 +1,49 @@
+{
+  "title": "Get In Touch",
+  "subtitle": "Have an idea or project in mind? Let's connect and build something meaningful together.",
+  "email": "numaankazi145@gmail.com",
+  "terminal": {
+    "file": "contact.js",
+    "command": "$ npm run contact-developer",
+    "lines": [
+      "✓ Open to new opportunities",
+      "✓ Available for collaboration",
+      "✓ Ready to build great products"
+    ]
+  },
+  "details": [
+    {
+      "icon": "pin",
+      "label": "Location",
+      "value": "Pune, India",
+      "hint": "Available for remote, hybrid, or offline work.",
+      "href": "https://maps.google.com"
+    },
+    {
+      "icon": "mail",
+      "label": "Email",
+      "value": "numaankazi145@gmail.com",
+      "hint": "Best way to reach me",
+      "href": "mailto:numaankazi145@gmail.com"
+    },
+    {
+      "icon": "phone",
+      "label": "Phone",
+      "value": "9156538381",
+      "hint": "Available 24/7",
+      "href": "tel:+9156538381"
+    }
+  ],
+  "availabilityTitle": "Availability",
+  "availability": [
+    "Full-time Opportunities",
+    " Software Development Roles",
+    "Freelance Projects",
+    "Technical Consulting",
+    "Code Reviews"
+  ],
+  "connectTitle": "Connect",
+  "formTitle": "Let's Build Something",
+  "formButton": "Deploy Message",
+  "responseTime": "Response time: Usually within 24 hours ⚡"
+}

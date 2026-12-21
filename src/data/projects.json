@@ -1,0 +1,42 @@
+{
+  "title": "Featured Projects",
+  "subtitle": "Here are some of my recent projects that showcase my skills and passion for creating innovative solutions.",
+  "items": [
+    {
+      "id": "project-one",
+      "title": "HRMS Insight-360",
+      "status": "Production",
+      "stars": 0,
+      "forks": 248,
+      "description": "A short description of what this project does and the problem it solves.",
+      "image": "/images/hrms-project.png",
+      "tags": ["React", "TypeScript", "Rest APIs", "Node.js", "PostgreSQL"],
+      "demoUrl": "https://44.222.149.64/sign-in",
+      "codeUrl": "https://github.com/Numaan-Kazi?tab=repositories"
+    },
+    {
+      "id": "project-two",
+      "title": "CBI (Competency Based Interview Portal)",
+      "status": "Production",
+      "stars": 0,
+      "forks": 17,
+      "description": "A short description of what this project does and the problem it solves.",
+      "image": "/images/cbi-project.png",
+      "tags": ["Next.js", "Tailwind CSS", "MongoDB"],
+      "demoUrl": "",
+      "codeUrl": "https://github.com/Numaan-Kazi?tab=repositories"
+    },
+    {
+      "id": "project-three",
+      "title": "QuickBuy E-Commerce",
+      "status": "In Progress",
+      "stars": 0,
+      "forks": 20,
+      "description": "A short description of what this project does and the problem it solves.",
+      "image": "/images/quickbuy-project.jpg",
+      "tags": ["React", "Express", "Docker"],
+      "demoUrl": "",
+      "codeUrl": "https://github.com/Numaan-Kazi?tab=repositories"
+    }
+  ]
+}

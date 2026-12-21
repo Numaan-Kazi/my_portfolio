@@ -1,0 +1,42 @@
+{
+  "title": "Company I've Worked With",
+  "subtitle": "I've collaborated with amazing teams to build impactful products.",
+  "trustedTitle": "Trusted by innovative company",
+  "items": [
+    {
+      "id": "apsisId",
+      "company": "Apsis Solutions Private Limited",
+      "role": "Associate Software Engineer",
+      "period": "June 2025 - Nov 2026",
+      "logo": "/images/images.jpg",
+      "website": "https://apsissolutions.com/",
+      "projects": [
+        "Dashboard Development",
+        "Performance Optimization",
+        "Authentication and Security",
+        "E-commerce Platform",
+        "Design System",
+        "Reusable Component Library",
+        "Internal Tools",
+        "REST API Integration",
+        "Bug Fixing and Maintenance"
+      ],
+      "technologies": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Angular",
+        "Tailwind CSS",
+        "Node.js",
+        "PostgreSQL",
+        "MySQL",
+        "Express.js",
+        "REST APIs",
+        "Git & Github",
+        "Bit Bucket",
+        "Odoo"
+      ]
+    }
+  ]
+}
