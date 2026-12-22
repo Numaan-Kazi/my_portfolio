@@ -43,7 +43,7 @@ export default function Hero() {
           <div className="flex flex-col gap-4 items-start lg:flex-row">
             <motion.div {...fadeUp(0.7)} className="mt-4 lg:mt-8">
               <a
-                href="Numaan_Kazi_Cv_FullStack.pdf"
+                href="/pdf/Numaan_Kazi_Cv_FullStack.pdf"
                 download="Numaan-Kazi-Cv-FullStack.pdf"
                 className="btn-gradient font-mono"
               >
